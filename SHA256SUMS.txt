@@ -1,0 +1,2 @@
+74f6b31d923ac155a4bd58505fd557007d7a4b227d0e86a551c7fba1084b57e9  Hush_0.7.5_x64-setup.exe
+bd6239be172bf872523effa0ace2c90e3d7f8555d72933e9a11b30ec4df9bbcb  Hush_0.7.5_x64_portable.zip
