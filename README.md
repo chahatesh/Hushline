@@ -31,7 +31,11 @@ See [feature status](docs/FEATURES.md) for supported behavior and compatibility 
 
 Requires Windows 10/11 x64, Microsoft Edge WebView2, a microphone, and desktop microphone permission. Normal use requires no administrator access or background service.
 
-Build from source using the instructions below, or obtain a development installer from a successful [Windows build](https://github.com/chahatesh/Hushline/actions/workflows/ci.yml). Development artifacts are labeled unverified. A build produces a per-user installer and a portable executable ZIP; the portable build shares the usual Windows app-data profile.
+**[Download Hush 0.7.5 for Windows](https://github.com/chahatesh/Hushline/raw/refs/heads/codex/windows-downloads/Hush_0.7.5_x64-setup.exe)** · [Portable ZIP](https://github.com/chahatesh/Hushline/raw/refs/heads/codex/windows-downloads/Hush_0.7.5_x64_portable.zip) · [Download details and checksums](https://github.com/chahatesh/Hushline/tree/codex/windows-downloads)
+
+These public downloads are unsigned development builds. Automated Windows checks passed; production signing and full live microphone-to-field acceptance remain pending. No GitHub account is needed to download.
+
+Build from source using the instructions below, or obtain development artifacts from a successful [Windows build](https://github.com/chahatesh/Hushline/actions/workflows/ci.yml). Development artifacts are labeled unverified. A build produces a per-user installer and a portable executable ZIP; the portable build shares the usual Windows app-data profile.
 
 The installer creates **Hush Dictation** shortcuts. **Settings → General → Software updates** checks the latest stable GitHub release. A standard per-user installation can download, verify, and install a signed update in place, then reopen Hush. Portable copies and custom install locations show a GitHub download link. Checks only run when requested.
 
